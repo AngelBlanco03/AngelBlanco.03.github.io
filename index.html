@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti, mi amor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Música (tú cambias el link del audio) -->
+    <audio id="music" autoplay loop>
+        <source src="Boyfriend.mp3" type="audio/mp3">
+    </audio>
+
+    <div class="container">
+        <div class="envelope" onclick="openLetter()">
+            <div class="flap"></div>
+            <div class="letter">
+                <h2>Para mi niña hermosa</h2>
+
+                <p>
+                    Mi vida… hoy cumplimos dos meses, y aunque a veces nuestro camino se vuelva complicado —incluso el simple hecho de llamarnos “novios”— quiero que tengas algo muy claro: te amo con una fuerza que no me cabe en el pecho.
+Tenerte en mi vida es un regalo que agradezco todos los días. Me llenas el alma, me das calma, me haces sentir que incluso en mis días más pesados existe un lugar donde todo se vuelve más suave… y ese lugar eres tú.
+Hoy nos toca estar lejos, pero aun así te siento cerca. Te pienso a cada rato, te llevo conmigo en cada momento, y no hay distancia que pueda apagar lo importante que eres para mí.
+Gracias por tu cariño, por tu luz, por la paz que me das y por hacer mis días más bonitos sin siquiera intentarlo.
+Se que es algo sencillo pero echo con todo el amor del mundo mi Fanny.
+
+                </p>
+
+                <div class="photos">
+                    <img src="images/3.jpeg" alt="Foto 1">
+                    <img src="images/4.jpeg" alt="Foto 2">
+                    <img src="images/5.jpeg" alt="Foto 3">
+                </div>
+
+                <p class="final">
+                    Te Amo muchísimo mami 💜  
+                    — Tu Angel Blanco
+                </p>
+            </div>
+        </div>
+    </div>
+
+<script>
+    function openLetter() {
+        document.querySelector('.envelope').classList.toggle('open');
+        document.getElementById("music").play();
+    }
+</script>
+
+</body>
+</html>
